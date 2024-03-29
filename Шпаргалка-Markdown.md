@@ -3,7 +3,7 @@
 > [!TIP]
 > Optional information to help a user be more successful.
 
-> [!IMPORTANT]
+> [!ВАЖНО]
 > Essential information required for user success.
 
 > [!CAUTION]
